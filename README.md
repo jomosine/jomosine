@@ -13,7 +13,7 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
 ### 👨‍💻 Apresentação Visual
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jomosine/Portifolio/main/Gemini_Generated_Image_mota_neto_python_profile.jpg" alt="Banner de Apresentação de Mota Neto" width="100%">
+  <img src="https://github.com/jomosine/jomosine/blob/main/Gemini_Generated_Image_fegjz8fegjz8fegj.jpg" alt="Banner de Apresentação de Mota Neto" width="100%">
 </div>
 
 ---
