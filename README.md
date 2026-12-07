@@ -45,9 +45,9 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
   * **Objetivo:** centralizar projetos, estudos e aplicações desenvolvidas na jornada em dados e tecnologia.
   * **Stack:** `HTML` `CSS` `JavaScript` `Python`
 
-* **[Site The Big Bang Theory](https://github.com/jomosine/sitebigbangtheory)**
-  * **Objetivo:** estruturar uma página web temática com foco em layout, organização visual e interatividade front-end.
-  * **Stack:** `HTML` `CSS` `JavaScript`
+* **[Rota Fácil](https://github.com/jomosine/rota-facil)**
+  * **Objetivo:** solução voltada para planejamento, otimização e organização de trajetos e rotas logísticas de forma simples e intuitiva.
+  * **Stack:** `JavaScript` `HTML` `CSS`
 
 ---
 
