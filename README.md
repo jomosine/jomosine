@@ -51,25 +51,12 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
 
 ---
 
-### 📈 Estatísticas do GitHub
-
-<div align="center">
-  <a href="https://github.com/jomosine">
-    <img src="https://github-readme-stats.vercel.app/api?username=jomosine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Mota Neto" />
-  </a>
-  <br><br>
-  <a href="https://github.com/jomosine">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jomosine&layout=compact&theme=tokyonight" alt="Linguagens mais usadas" />
-  </a>
-</div>
-
----
-
 ### 📬 Conecte-se Comigo
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mota-neto-data)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585985221780)
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jomosine@hotmail.com)
 
 </div>
