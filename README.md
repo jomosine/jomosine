@@ -18,6 +18,10 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
 
 ---
 
+<img alt="Snake animation" src="https://raw.githubusercontent.com/VictorNascimento14/VictorNascimento14/output/github-contribution-grid-snake.svg" style="visibility: visible; max-width: 100%;">
+
+---
+
 ### 🛠️ Tecnologias e Ferramentas
 
 <div align="center">
