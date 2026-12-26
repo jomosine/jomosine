@@ -59,7 +59,7 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
   * **Objetivo:** centralizar projetos, estudos e aplicações desenvolvidas na jornada em dados e tecnologia.
   * **Stack:** `HTML` `CSS` `JavaScript` `Python`
 
-* **Rota Fácil** — [Repositório](https://github.com/jomosine/rota-facil)
+* **Rota Fácil** — [Repositório](https://github.com/jomosine/rota-facil) • [Demo ao vivo]((https://rota-facil-ochre.vercel.app/))
   * **Objetivo:** solução voltada para planejamento, otimização e organização de trajetos e rotas logísticas de forma simples e intuitiva.
   * **Stack:** `JavaScript` `HTML` `CSS`
 
