@@ -51,9 +51,9 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
   * **Objetivo:** simular cenários e cálculos relacionados ao financiamento estudantil FIES com foco em clareza de regras e resultados.
   * **Stack:** `Python` `HTML` `CSS` `JavaScript`
 
-* **Calculadora IMC** — [Repositório](https://github.com/jomosine/CalculadoraIMC)
-  * **Objetivo:** calcular o Índice de Massa Corporal e apresentar a classificação correspondente de forma direta e interativa.
-  * **Stack:** `HTML` `CSS` `JavaScript`
+* **Raio X do Mercado de Dados no Brasil** — [Repositório](https://github.com/jomosine/raio-x-mercado-dados-brasil)
+  * **Objetivo:** Fazer uma análise criteriosa sobre o mercado de Análise de Dados no Brasil, destacando média salarial por região.
+  * **Stack:** `HTML` `CSS` `Python` `Streamlit`
 
 * **Meu Portfólio** — [Repositório](https://github.com/jomosine/Meu_Portifolio)
   * **Objetivo:** centralizar projetos, estudos e aplicações desenvolvidas na jornada em dados e tecnologia.
