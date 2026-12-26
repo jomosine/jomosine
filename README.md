@@ -53,7 +53,7 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
 
 * **Raio X do Mercado de Dados no Brasil** — [Repositório](https://github.com/jomosine/raio-x-mercado-dados-brasil)
   * **Objetivo:** Fazer uma análise criteriosa sobre o mercado de Análise de Dados no Brasil, destacando média salarial por região.
-  * **Stack:** `HTML` `CSS` `Python` `Streamlit`
+  * **Stack:** `HTML` `CSS` `Python` `Streamlit` `Pandas`
 
 * **Meu Portfólio** — [Repositório](https://github.com/jomosine/Meu_Portifolio)
   * **Objetivo:** centralizar projetos, estudos e aplicações desenvolvidas na jornada em dados e tecnologia.
