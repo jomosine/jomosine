@@ -1,38 +1,44 @@
-# Olá, eu sou o Mota Neto! 👋
+<div align="center">
+  <img src="./banner.jpg" alt="Banner de Apresentação de Mota Neto" width="100%" />
+</div>
+
+<br>
 
 <div align="center">
+  <h1>Olá, eu sou o Mota Neto! 👋</h1>
+  <p><strong>Analista de Dados em formação | Python • SQL • Pandas • Power BI</strong></p>
   <img src="https://komarev.com/ghpvc/?username=jomosine&color=blue&style=flat-square" alt="Visitas ao perfil" />
 </div>
 
 <br>
 
-Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, focado em transformar informações brutas em análises claras, visualizações úteis e soluções práticas usando **Python**. Este espaço reúne meus estudos, projetos web e experimentos com dados.
+Sou um profissional em formação na área de **Dados e Tecnologia**, focado em transformar dados brutos em **análises claras, indicadores acionáveis e aplicações práticas** usando **Python** e ferramentas de BI.
 
-- 🔭 Atualmente aprofundando meus estudos em **Python, SQL, Pandas e Power BI**
-- 🧪 Desenvolvendo projetos práticos de **análise de dados e aplicações web**
-- 💼 Aberto a oportunidades na área de **Dados e Tecnologia**
+Este espaço reúne meus projetos de ponta a ponta — da exploração e tratamento de dados até a visualização e publicação de aplicações web.
 
----
-
-### 👨‍💻 Apresentação Visual
-
-<div align="center">
-  <img src="./banner.jpg" alt="Banner de Apresentação de Mota Neto" width="100%" />
-</div>
+- 🔭 Aprofundando estudos em **Python, SQL, Pandas, Power BI e visualização de dados**
+- 🧪 Construindo projetos práticos focados em **resolução de problemas reais**
+- 💼 Aberto a oportunidades como **Estagiário ou Analista de Dados Júnior**
 
 ---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake.svg" style="visibility: visible; max-width: 100%;" />
-  </picture>
+
+<picture>
+
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake-dark.svg" />
+
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake.svg" />
+
+<img alt="Snake animation" src="https://raw.githubusercontent.com/jomosine/jomosine/output/github-contribution-grid-snake.svg" style="visibility: visible; max-width: 100%;" />
+
+</picture>
+
 </div>
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### 🛠️ Stack Tecnológica
 
 <div align="center">
 
@@ -47,21 +53,21 @@ Sou entusiasta e profissional em formação na área de **Dados e Tecnologia**, 
 
 ### 📊 Projetos em Destaque
 
-* **Calculadora FIES** — [Repositório](https://github.com/jomosine/Calculadora-FIES) • [Demo ao vivo](https://jomosine.github.io/Calculadora-FIES/)
-  * **Objetivo:** simular cenários e cálculos relacionados ao financiamento estudantil FIES com foco em clareza de regras e resultados.
-  * **Stack:** `Python` `HTML` `CSS` `JavaScript`
+- **Raio X do Mercado de Dados no Brasil** — [Repositório](https://github.com/jomosine/raio-x-mercado-dados-brasil) <!-- • [Demo ao vivo](COLE_AQUI_O_LINK_DO_STREAMLIT) -->
+  - **Objetivo:** Análise exploratória sobre o mercado de Análise de Dados no Brasil, destacando médias salariais por região e perfil profissional em um dashboard interativo.
+  - **Stack:** `Python` `Pandas` `Streamlit` `HTML` `CSS`
 
-* **Raio X do Mercado de Dados no Brasil** — [Repositório](https://github.com/jomosine/raio-x-mercado-dados-brasil)
-  * **Objetivo:** Fazer uma análise criteriosa sobre o mercado de Análise de Dados no Brasil, destacando média salarial por região.
-  * **Stack:** `HTML` `CSS` `Python` `Streamlit` `Pandas`
+- **Filmes e Séries** — [Repositório](https://github.com/jomosine/filmes_series) <!-- • [Demo ao vivo](COLE_AQUI_O_LINK_DA_DEMO) -->
+  - **Objetivo:** Aplicação para catálogo, busca e organização de filmes e séries, oferecendo uma navegação prática e intuitiva.
+  - **Stack:** `Python` `Pandas` `Streamlit` `HTML` `CSS` `JavaScript`
 
-* **Meu Portfólio** — [Repositório](https://github.com/jomosine/Meu_Portifolio)
-  * **Objetivo:** centralizar projetos, estudos e aplicações desenvolvidas na jornada em dados e tecnologia.
-  * **Stack:** `HTML` `CSS` `JavaScript` `Python`
+- **Rota Fácil** — [Repositório](https://github.com/jomosine/rota-facil) • [Demo ao vivo](https://rota-facil-ochre.vercel.app/)
+  - **Objetivo:** Aplicação web para planejamento, organização e otimização de trajetos e rotas logísticas de forma simples e intuitiva.
+  - **Stack:** `JavaScript` `HTML` `CSS`
 
-* **Rota Fácil** — [Repositório](https://github.com/jomosine/rota-facil) • [Demo ao vivo](https://rota-facil-ochre.vercel.app/)
-  * **Objetivo:** solução voltada para planejamento, otimização e organização de trajetos e rotas logísticas de forma simples e intuitiva.
-  * **Stack:** `JavaScript` `HTML` `CSS`
+- **Meu Portfólio** — [Repositório](https://github.com/jomosine/Meu_Portifolio) • [Demo ao vivo](https://portifolio-two-ashy-21.vercel.app/)
+  - **Objetivo:** Hub centralizador de projetos, estudos e aplicações desenvolvidas ao longo da minha trajetória em Dados e Tecnologia.
+  - **Stack:** `Python` `JavaScript` `HTML` `CSS`
 
 ---
 
